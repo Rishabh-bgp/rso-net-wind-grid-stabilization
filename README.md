@@ -15,6 +15,8 @@ Er. Rishabh Aryan, "Recursive Self-Optimizing Neural Architectures for Ultra-Hig
 
 Authors: Rishabh Aryan (sole author). Any simplifications in this Python rebuild are noted under Limitations.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 1. **RSO-Net forecaster:** stacked dilated causal convolutions (dilations 1, 2, 4, 8) followed by multi-head self-attention, with a **quantile head** (P10/P50/P90, monotone by construction) trained with pinball loss.
